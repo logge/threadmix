@@ -3,11 +3,12 @@
 A DJ that runs itself. Point it at your music and it plays one continuous,
 beatmatched mix.
 
-**Website and downloads: https://logge.github.io/threadmix**
+**Website and downloads: https://sideblabs.com/threadmix/**
 
-This repository holds the website (GitHub Pages, from `main`) and the
-installers ([Releases](https://github.com/logge/threadmix/releases)). The
-source code of each version is attached to its release as
+This repository holds the installers
+([Releases](https://github.com/logge/threadmix/releases)). The website is in the
+[sideblabs.com](https://github.com/logge/sideblabs.com) repository; the page here
+is an older copy of it. The source code of each version is attached to its release as
 `ThreadMix-source.zip`.
 
 The release assets keep the same names from version to version, so the site's
